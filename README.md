@@ -4,7 +4,7 @@ BOM-MetricGuard is a CAD release-audit tool for SolidWorks assemblies.
 
 It analyzes native SolidWorks files, compares their unit metadata with the exported STEP assembly, detects suspicious component issues, and provides an interactive 3D inspection workflow powered by Zoo APIs.
 
-Contributors: Ana Silkin & Sofiia Hodyna
+## Contributors: Ana Silkin & Sofiia Hodyna
 
 ## Demo
 

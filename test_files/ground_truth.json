@@ -1,0 +1,15 @@
+{
+  "jack": {
+    "inch_parts": [
+      "Рычаг.SLDPRT",
+      "Храповое колесо.SLDPRT"
+    ],
+    "suspicious_duplicate": {
+      "part": "Ребро",
+      "count": 4
+    }
+  },
+  "bearing": {
+    "missing_material_part": "вверх.SLDPRT"
+  }
+}

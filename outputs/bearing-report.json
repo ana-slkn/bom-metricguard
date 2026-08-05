@@ -1,0 +1,41 @@
+{
+  "inputs": {
+    "rar": "подшипник.rar",
+    "step": "assemblybearing.STEP"
+  },
+  "native_project": {
+    "parts_count": 2,
+    "assemblies_count": 1,
+    "parts": [
+      "вверх.SLDPRT",
+      "низ.SLDPRT"
+    ],
+    "assemblies": [
+      "Сборка3.SLDASM"
+    ]
+  },
+  "step_analysis": {
+    "declared_unit": "MILLI.METRE",
+    "part_names": [
+      "низ",
+      "вверх",
+      "assembly"
+    ],
+    "raw_unit_lines_count": 71,
+    "occurrence_count": 2
+  },
+  "part_step_analysis": [],
+  "findings": [
+    {
+      "type": "missing_material",
+      "severity": "critical",
+      "part": "вверх.SLDPRT",
+      "message": "No material is assigned in the native SolidWorks metadata."
+    }
+  ],
+  "summary": {
+    "critical": 1,
+    "warnings": 0,
+    "info": 0
+  }
+}

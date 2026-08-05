@@ -1,0 +1,630 @@
+{
+  "inputs": {
+    "rar": "домкрат.rar",
+    "step": "jack.STEP"
+  },
+  "native_project": {
+    "parts_count": 24,
+    "assemblies_count": 2,
+    "parts": [
+      "Шайба 12 ГОСТ 9649-78.SLDPRT",
+      "Шплинт 2,5x25 ГОСТ 397-79.sldprt",
+      "Pin 397 P_gost.sldprt",
+      "SC GOST 17475_gost.sldprt",
+      "Sp Sc 1478_gost.SLDPRT",
+      "Washer 11371_gost.sldprt",
+      "Винт A.M10-6gx12 ГОСТ 1478-93.sldprt",
+      "Винт A.M10x20 ГОСТ 17475-80.sldprt",
+      "Винт A.M12-6gx25 ГОСТ 1478-93.sldprt",
+      "Болт подъёма.SLDPRT",
+      "Гайка.SLDPRT",
+      "Головка домкрата.SLDPRT",
+      "Основа.SLDPRT",
+      "Ось собачки.SLDPRT",
+      "Пружина.SLDPRT",
+      "Ребро.SLDPRT",
+      "Рычаг.SLDPRT",
+      "Собачка.SLDPRT",
+      "Стойка.SLDPRT",
+      "Фиксатор.SLDPRT",
+      "Храповое колесо.SLDPRT",
+      "Шайба конечная.SLDPRT",
+      "Шайба.SLDPRT",
+      "Шпонка.SLDPRT"
+    ],
+    "assemblies": [
+      "Домкрат.SLDASM",
+      "Корпус.SLDASM"
+    ]
+  },
+  "step_analysis": {
+    "declared_unit": "MILLI.METRE",
+    "part_names": [
+      "Собачка",
+      "Шайба конечная",
+      "jack",
+      "Основа",
+      "Болт подъёма",
+      "Винт A.M10x20 ГОСТ 17475-80_Винт A.M10x20 ГОСТ 17475-80",
+      "Пружина",
+      "Винт A.M10-6gx12 ГОСТ 1478-93_Винт A.M10-6gx12 ГОСТ 1478-93",
+      "Корпус",
+      "Гайка",
+      "Стойка",
+      "Ребро",
+      "Винт A.M12-6gx25 ГОСТ 1478-93_Винт A.M12-6gx25 ГОСТ 1478-93",
+      "Шпонка",
+      "Шайба 12 ГОСТ 9649-78",
+      "Рычаг",
+      "Ось собачки",
+      "Храповое колесо",
+      "Головка домкрата",
+      "Шплинт 2,5x25 ГОСТ 397-79_Шплинт 2,5x25 ГОСТ 397-79",
+      "Шайба",
+      "Фиксатор"
+    ],
+    "raw_unit_lines_count": 314,
+    "occurrence_count": 28
+  },
+  "native_solidworks_analysis": [
+    {
+      "path": "C:\\Users\\Ane4ka\\AppData\\Local\\Temp\\metricguard_x2enxg7r\\домкрат\\домкрат\\ToolBox\\Шайбы\\Шайба 12 ГОСТ 9649-78.SLDPRT",
+      "filename": "Шайба 12 ГОСТ 9649-78.SLDPRT",
+      "configurations": [
+        "По умолчанию"
+      ],
+      "materials": [
+        "Материал <не указан>"
+      ],
+      "material_missing": true,
+      "unit_system": "CUSTOM",
+      "linear_unit": null,
+      "unit_source": "binary:3",
+      "warnings": [
+        "Custom unit system detected; exact linear unit is not decoded."
+      ]
+    },
+    {
+      "path": "C:\\Users\\Ane4ka\\AppData\\Local\\Temp\\metricguard_x2enxg7r\\домкрат\\домкрат\\ToolBox\\Шплинт\\Шплинт 2,5x25 ГОСТ 397-79.sldprt",
+      "filename": "Шплинт 2,5x25 ГОСТ 397-79.sldprt",
+      "configurations": [
+        "Шплинт 2,5x25 ГОСТ 397-79"
+      ],
+      "materials": [
+        null
+      ],
+      "material_missing": true,
+      "unit_system": null,
+      "linear_unit": null,
+      "unit_source": null,
+      "warnings": [
+        "Native unit system could not be determined."
+      ]
+    },
+    {
+      "path": "C:\\Users\\Ane4ka\\AppData\\Local\\Temp\\metricguard_x2enxg7r\\домкрат\\домкрат\\болты винты\\Винт A.M10-6gx12 ГОСТ 1478-93.sldprt",
+      "filename": "Винт A.M10-6gx12 ГОСТ 1478-93.sldprt",
+      "configurations": [
+        "Винт A.M10-6gx12 ГОСТ 1478-93"
+      ],
+      "materials": [
+        null
+      ],
+      "material_missing": true,
+      "unit_system": null,
+      "linear_unit": null,
+      "unit_source": null,
+      "warnings": [
+        "Native unit system could not be determined."
+      ]
+    },
+    {
+      "path": "C:\\Users\\Ane4ka\\AppData\\Local\\Temp\\metricguard_x2enxg7r\\домкрат\\домкрат\\болты винты\\Винт A.M10x20 ГОСТ 17475-80.sldprt",
+      "filename": "Винт A.M10x20 ГОСТ 17475-80.sldprt",
+      "configurations": [
+        "Винт A.M10x20 ГОСТ 17475-80"
+      ],
+      "materials": [
+        null
+      ],
+      "material_missing": true,
+      "unit_system": null,
+      "linear_unit": null,
+      "unit_source": null,
+      "warnings": [
+        "Native unit system could not be determined."
+      ]
+    },
+    {
+      "path": "C:\\Users\\Ane4ka\\AppData\\Local\\Temp\\metricguard_x2enxg7r\\домкрат\\домкрат\\болты винты\\Винт A.M12-6gx25 ГОСТ 1478-93.sldprt",
+      "filename": "Винт A.M12-6gx25 ГОСТ 1478-93.sldprt",
+      "configurations": [
+        "Винт A.M12-6gx25 ГОСТ 1478-93"
+      ],
+      "materials": [
+        null
+      ],
+      "material_missing": true,
+      "unit_system": null,
+      "linear_unit": null,
+      "unit_source": null,
+      "warnings": [
+        "Native unit system could not be determined."
+      ]
+    },
+    {
+      "path": "C:\\Users\\Ane4ka\\AppData\\Local\\Temp\\metricguard_x2enxg7r\\домкрат\\домкрат\\домкрат\\Болт подъёма.SLDPRT",
+      "filename": "Болт подъёма.SLDPRT",
+      "configurations": [
+        "По умолчанию"
+      ],
+      "materials": [
+        "Материал <не указан>"
+      ],
+      "material_missing": true,
+      "unit_system": "CUSTOM",
+      "linear_unit": null,
+      "unit_source": "binary:3",
+      "warnings": [
+        "Custom unit system detected; exact linear unit is not decoded."
+      ]
+    },
+    {
+      "path": "C:\\Users\\Ane4ka\\AppData\\Local\\Temp\\metricguard_x2enxg7r\\домкрат\\домкрат\\домкрат\\Гайка.SLDPRT",
+      "filename": "Гайка.SLDPRT",
+      "configurations": [
+        "По умолчанию"
+      ],
+      "materials": [
+        "Материал <не указан>"
+      ],
+      "material_missing": true,
+      "unit_system": "CUSTOM",
+      "linear_unit": null,
+      "unit_source": "binary:3",
+      "warnings": [
+        "Custom unit system detected; exact linear unit is not decoded."
+      ]
+    },
+    {
+      "path": "C:\\Users\\Ane4ka\\AppData\\Local\\Temp\\metricguard_x2enxg7r\\домкрат\\домкрат\\домкрат\\Головка домкрата.SLDPRT",
+      "filename": "Головка домкрата.SLDPRT",
+      "configurations": [
+        "По умолчанию"
+      ],
+      "materials": [
+        "Материал <не указан>"
+      ],
+      "material_missing": true,
+      "unit_system": "CUSTOM",
+      "linear_unit": null,
+      "unit_source": "binary:3",
+      "warnings": [
+        "Custom unit system detected; exact linear unit is not decoded."
+      ]
+    },
+    {
+      "path": "C:\\Users\\Ane4ka\\AppData\\Local\\Temp\\metricguard_x2enxg7r\\домкрат\\домкрат\\домкрат\\Основа.SLDPRT",
+      "filename": "Основа.SLDPRT",
+      "configurations": [
+        "По умолчанию"
+      ],
+      "materials": [
+        "Материал <не указан>"
+      ],
+      "material_missing": true,
+      "unit_system": "CUSTOM",
+      "linear_unit": null,
+      "unit_source": "binary:3",
+      "warnings": [
+        "Custom unit system detected; exact linear unit is not decoded."
+      ]
+    },
+    {
+      "path": "C:\\Users\\Ane4ka\\AppData\\Local\\Temp\\metricguard_x2enxg7r\\домкрат\\домкрат\\домкрат\\Ось собачки.SLDPRT",
+      "filename": "Ось собачки.SLDPRT",
+      "configurations": [
+        "По умолчанию"
+      ],
+      "materials": [
+        "Материал <не указан>"
+      ],
+      "material_missing": true,
+      "unit_system": "CUSTOM",
+      "linear_unit": null,
+      "unit_source": "binary:3",
+      "warnings": [
+        "Custom unit system detected; exact linear unit is not decoded."
+      ]
+    },
+    {
+      "path": "C:\\Users\\Ane4ka\\AppData\\Local\\Temp\\metricguard_x2enxg7r\\домкрат\\домкрат\\домкрат\\Пружина.SLDPRT",
+      "filename": "Пружина.SLDPRT",
+      "configurations": [
+        "По умолчанию"
+      ],
+      "materials": [
+        "Материал <не указан>"
+      ],
+      "material_missing": true,
+      "unit_system": "CUSTOM",
+      "linear_unit": null,
+      "unit_source": "binary:3",
+      "warnings": [
+        "Custom unit system detected; exact linear unit is not decoded."
+      ]
+    },
+    {
+      "path": "C:\\Users\\Ane4ka\\AppData\\Local\\Temp\\metricguard_x2enxg7r\\домкрат\\домкрат\\домкрат\\Ребро.SLDPRT",
+      "filename": "Ребро.SLDPRT",
+      "configurations": [
+        "По умолчанию"
+      ],
+      "materials": [
+        "Материал <не указан>"
+      ],
+      "material_missing": true,
+      "unit_system": "CUSTOM",
+      "linear_unit": null,
+      "unit_source": "binary:3",
+      "warnings": [
+        "Custom unit system detected; exact linear unit is not decoded."
+      ]
+    },
+    {
+      "path": "C:\\Users\\Ane4ka\\AppData\\Local\\Temp\\metricguard_x2enxg7r\\домкрат\\домкрат\\домкрат\\Рычаг.SLDPRT",
+      "filename": "Рычаг.SLDPRT",
+      "configurations": [
+        "По умолчанию"
+      ],
+      "materials": [
+        "Материал <не указан>"
+      ],
+      "material_missing": true,
+      "unit_system": "IPS",
+      "linear_unit": "inch",
+      "unit_source": "binary:2",
+      "warnings": []
+    },
+    {
+      "path": "C:\\Users\\Ane4ka\\AppData\\Local\\Temp\\metricguard_x2enxg7r\\домкрат\\домкрат\\домкрат\\Собачка.SLDPRT",
+      "filename": "Собачка.SLDPRT",
+      "configurations": [
+        "По умолчанию"
+      ],
+      "materials": [
+        "Материал <не указан>"
+      ],
+      "material_missing": true,
+      "unit_system": "CUSTOM",
+      "linear_unit": null,
+      "unit_source": "binary:3",
+      "warnings": [
+        "Custom unit system detected; exact linear unit is not decoded."
+      ]
+    },
+    {
+      "path": "C:\\Users\\Ane4ka\\AppData\\Local\\Temp\\metricguard_x2enxg7r\\домкрат\\домкрат\\домкрат\\Стойка.SLDPRT",
+      "filename": "Стойка.SLDPRT",
+      "configurations": [
+        "По умолчанию"
+      ],
+      "materials": [
+        "Материал <не указан>"
+      ],
+      "material_missing": true,
+      "unit_system": "CUSTOM",
+      "linear_unit": null,
+      "unit_source": "binary:3",
+      "warnings": [
+        "Custom unit system detected; exact linear unit is not decoded."
+      ]
+    },
+    {
+      "path": "C:\\Users\\Ane4ka\\AppData\\Local\\Temp\\metricguard_x2enxg7r\\домкрат\\домкрат\\домкрат\\Фиксатор.SLDPRT",
+      "filename": "Фиксатор.SLDPRT",
+      "configurations": [
+        "По умолчанию"
+      ],
+      "materials": [
+        "Материал <не указан>"
+      ],
+      "material_missing": true,
+      "unit_system": "CUSTOM",
+      "linear_unit": null,
+      "unit_source": "binary:3",
+      "warnings": [
+        "Custom unit system detected; exact linear unit is not decoded."
+      ]
+    },
+    {
+      "path": "C:\\Users\\Ane4ka\\AppData\\Local\\Temp\\metricguard_x2enxg7r\\домкрат\\домкрат\\домкрат\\Храповое колесо.SLDPRT",
+      "filename": "Храповое колесо.SLDPRT",
+      "configurations": [
+        "По умолчанию"
+      ],
+      "materials": [
+        "Материал <не указан>"
+      ],
+      "material_missing": true,
+      "unit_system": "IPS",
+      "linear_unit": "inch",
+      "unit_source": "binary:2",
+      "warnings": []
+    },
+    {
+      "path": "C:\\Users\\Ane4ka\\AppData\\Local\\Temp\\metricguard_x2enxg7r\\домкрат\\домкрат\\домкрат\\Шайба конечная.SLDPRT",
+      "filename": "Шайба конечная.SLDPRT",
+      "configurations": [
+        "По умолчанию"
+      ],
+      "materials": [
+        "Материал <не указан>"
+      ],
+      "material_missing": true,
+      "unit_system": "CUSTOM",
+      "linear_unit": null,
+      "unit_source": "binary:3",
+      "warnings": [
+        "Custom unit system detected; exact linear unit is not decoded."
+      ]
+    },
+    {
+      "path": "C:\\Users\\Ane4ka\\AppData\\Local\\Temp\\metricguard_x2enxg7r\\домкрат\\домкрат\\домкрат\\Шайба.SLDPRT",
+      "filename": "Шайба.SLDPRT",
+      "configurations": [
+        "По умолчанию"
+      ],
+      "materials": [
+        "Материал <не указан>"
+      ],
+      "material_missing": true,
+      "unit_system": "CUSTOM",
+      "linear_unit": null,
+      "unit_source": "binary:3",
+      "warnings": [
+        "Custom unit system detected; exact linear unit is not decoded."
+      ]
+    },
+    {
+      "path": "C:\\Users\\Ane4ka\\AppData\\Local\\Temp\\metricguard_x2enxg7r\\домкрат\\домкрат\\домкрат\\Шпонка.SLDPRT",
+      "filename": "Шпонка.SLDPRT",
+      "configurations": [
+        "По умолчанию"
+      ],
+      "materials": [
+        "Материал <не указан>"
+      ],
+      "material_missing": true,
+      "unit_system": "CUSTOM",
+      "linear_unit": null,
+      "unit_source": "binary:3",
+      "warnings": [
+        "Custom unit system detected; exact linear unit is not decoded."
+      ]
+    }
+  ],
+  "part_step_analysis": [],
+  "findings": [
+    {
+      "type": "native_solidworks_part_skipped",
+      "severity": "info",
+      "part": "Pin 397 P_gost.sldprt",
+      "message": "Native SolidWorks analysis was skipped for Pin 397 P_gost.sldprt: Error: SolidWorks pre-2015 format (OLE2/CFB) is not supported. Resave the file with SolidWorks 2015 or later."
+    },
+    {
+      "type": "native_solidworks_part_skipped",
+      "severity": "info",
+      "part": "SC GOST 17475_gost.sldprt",
+      "message": "Native SolidWorks analysis was skipped for SC GOST 17475_gost.sldprt: Error: SolidWorks pre-2015 format (OLE2/CFB) is not supported. Resave the file with SolidWorks 2015 or later."
+    },
+    {
+      "type": "native_solidworks_part_skipped",
+      "severity": "info",
+      "part": "Sp Sc 1478_gost.SLDPRT",
+      "message": "Native SolidWorks analysis was skipped for Sp Sc 1478_gost.SLDPRT: Error: SolidWorks pre-2015 format (OLE2/CFB) is not supported. Resave the file with SolidWorks 2015 or later."
+    },
+    {
+      "type": "native_solidworks_part_skipped",
+      "severity": "info",
+      "part": "Washer 11371_gost.sldprt",
+      "message": "Native SolidWorks analysis was skipped for Washer 11371_gost.sldprt: Error: SolidWorks pre-2015 format (OLE2/CFB) is not supported. Resave the file with SolidWorks 2015 or later."
+    },
+    {
+      "type": "missing_material",
+      "severity": "warning",
+      "part": "Шайба 12 ГОСТ 9649-78.SLDPRT",
+      "source": "native_sldprt",
+      "message": "Шайба 12 ГОСТ 9649-78.SLDPRT has no assigned material in its native SolidWorks file."
+    },
+    {
+      "type": "missing_material",
+      "severity": "warning",
+      "part": "Шплинт 2,5x25 ГОСТ 397-79.sldprt",
+      "source": "native_sldprt",
+      "message": "Шплинт 2,5x25 ГОСТ 397-79.sldprt has no assigned material in its native SolidWorks file."
+    },
+    {
+      "type": "missing_material",
+      "severity": "warning",
+      "part": "Винт A.M10-6gx12 ГОСТ 1478-93.sldprt",
+      "source": "native_sldprt",
+      "message": "Винт A.M10-6gx12 ГОСТ 1478-93.sldprt has no assigned material in its native SolidWorks file."
+    },
+    {
+      "type": "missing_material",
+      "severity": "warning",
+      "part": "Винт A.M10x20 ГОСТ 17475-80.sldprt",
+      "source": "native_sldprt",
+      "message": "Винт A.M10x20 ГОСТ 17475-80.sldprt has no assigned material in its native SolidWorks file."
+    },
+    {
+      "type": "missing_material",
+      "severity": "warning",
+      "part": "Винт A.M12-6gx25 ГОСТ 1478-93.sldprt",
+      "source": "native_sldprt",
+      "message": "Винт A.M12-6gx25 ГОСТ 1478-93.sldprt has no assigned material in its native SolidWorks file."
+    },
+    {
+      "type": "missing_material",
+      "severity": "warning",
+      "part": "Болт подъёма.SLDPRT",
+      "source": "native_sldprt",
+      "message": "Болт подъёма.SLDPRT has no assigned material in its native SolidWorks file."
+    },
+    {
+      "type": "missing_material",
+      "severity": "warning",
+      "part": "Гайка.SLDPRT",
+      "source": "native_sldprt",
+      "message": "Гайка.SLDPRT has no assigned material in its native SolidWorks file."
+    },
+    {
+      "type": "missing_material",
+      "severity": "warning",
+      "part": "Головка домкрата.SLDPRT",
+      "source": "native_sldprt",
+      "message": "Головка домкрата.SLDPRT has no assigned material in its native SolidWorks file."
+    },
+    {
+      "type": "missing_material",
+      "severity": "warning",
+      "part": "Основа.SLDPRT",
+      "source": "native_sldprt",
+      "message": "Основа.SLDPRT has no assigned material in its native SolidWorks file."
+    },
+    {
+      "type": "missing_material",
+      "severity": "warning",
+      "part": "Ось собачки.SLDPRT",
+      "source": "native_sldprt",
+      "message": "Ось собачки.SLDPRT has no assigned material in its native SolidWorks file."
+    },
+    {
+      "type": "missing_material",
+      "severity": "warning",
+      "part": "Пружина.SLDPRT",
+      "source": "native_sldprt",
+      "message": "Пружина.SLDPRT has no assigned material in its native SolidWorks file."
+    },
+    {
+      "type": "missing_material",
+      "severity": "warning",
+      "part": "Ребро.SLDPRT",
+      "source": "native_sldprt",
+      "message": "Ребро.SLDPRT has no assigned material in its native SolidWorks file."
+    },
+    {
+      "type": "missing_material",
+      "severity": "warning",
+      "part": "Рычаг.SLDPRT",
+      "source": "native_sldprt",
+      "message": "Рычаг.SLDPRT has no assigned material in its native SolidWorks file."
+    },
+    {
+      "type": "part_unit_differs_from_assembly",
+      "severity": "critical",
+      "part": "Рычаг.SLDPRT",
+      "part_unit_system": "IPS",
+      "part_linear_unit": "inch",
+      "assembly_unit": "mm",
+      "source": "native_sldprt",
+      "message": "Рычаг.SLDPRT uses inch (IPS), while the assembly STEP uses mm."
+    },
+    {
+      "type": "missing_material",
+      "severity": "warning",
+      "part": "Собачка.SLDPRT",
+      "source": "native_sldprt",
+      "message": "Собачка.SLDPRT has no assigned material in its native SolidWorks file."
+    },
+    {
+      "type": "missing_material",
+      "severity": "warning",
+      "part": "Стойка.SLDPRT",
+      "source": "native_sldprt",
+      "message": "Стойка.SLDPRT has no assigned material in its native SolidWorks file."
+    },
+    {
+      "type": "missing_material",
+      "severity": "warning",
+      "part": "Фиксатор.SLDPRT",
+      "source": "native_sldprt",
+      "message": "Фиксатор.SLDPRT has no assigned material in its native SolidWorks file."
+    },
+    {
+      "type": "missing_material",
+      "severity": "warning",
+      "part": "Храповое колесо.SLDPRT",
+      "source": "native_sldprt",
+      "message": "Храповое колесо.SLDPRT has no assigned material in its native SolidWorks file."
+    },
+    {
+      "type": "part_unit_differs_from_assembly",
+      "severity": "critical",
+      "part": "Храповое колесо.SLDPRT",
+      "part_unit_system": "IPS",
+      "part_linear_unit": "inch",
+      "assembly_unit": "mm",
+      "source": "native_sldprt",
+      "message": "Храповое колесо.SLDPRT uses inch (IPS), while the assembly STEP uses mm."
+    },
+    {
+      "type": "missing_material",
+      "severity": "warning",
+      "part": "Шайба конечная.SLDPRT",
+      "source": "native_sldprt",
+      "message": "Шайба конечная.SLDPRT has no assigned material in its native SolidWorks file."
+    },
+    {
+      "type": "missing_material",
+      "severity": "warning",
+      "part": "Шайба.SLDPRT",
+      "source": "native_sldprt",
+      "message": "Шайба.SLDPRT has no assigned material in its native SolidWorks file."
+    },
+    {
+      "type": "missing_material",
+      "severity": "warning",
+      "part": "Шпонка.SLDPRT",
+      "source": "native_sldprt",
+      "message": "Шпонка.SLDPRT has no assigned material in its native SolidWorks file."
+    },
+    {
+      "type": "unmatched_native_filename",
+      "severity": "info",
+      "part": "Pin 397 P_gost.sldprt",
+      "message": "No direct filename match was found in the STEP product names. This may be caused by Toolbox aliases or renamed components."
+    },
+    {
+      "type": "unmatched_native_filename",
+      "severity": "info",
+      "part": "SC GOST 17475_gost.sldprt",
+      "message": "No direct filename match was found in the STEP product names. This may be caused by Toolbox aliases or renamed components."
+    },
+    {
+      "type": "unmatched_native_filename",
+      "severity": "info",
+      "part": "Sp Sc 1478_gost.SLDPRT",
+      "message": "No direct filename match was found in the STEP product names. This may be caused by Toolbox aliases or renamed components."
+    },
+    {
+      "type": "unmatched_native_filename",
+      "severity": "info",
+      "part": "Washer 11371_gost.sldprt",
+      "message": "No direct filename match was found in the STEP product names. This may be caused by Toolbox aliases or renamed components."
+    },
+    {
+      "type": "suspicious_duplicate_run",
+      "severity": "warning",
+      "part": "Ребро",
+      "count": 4,
+      "message": "Ребро appears 4 times consecutively in the assembly occurrence list."
+    }
+  ],
+  "summary": {
+    "critical": 2,
+    "warnings": 21,
+    "info": 8
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "inputs": {
+    "rar": "домкрат.rar",
+    "step": "jack.STEP"
+  },
+  "native_project": {
+    "parts_count": 24,
+    "assemblies_count": 2,
+    "parts": [
+      "Шайба 12 ГОСТ 9649-78.SLDPRT",
+      "Шплинт 2,5x25 ГОСТ 397-79.sldprt",
+      "Pin 397 P_gost.sldprt",
+      "SC GOST 17475_gost.sldprt",
+      "Sp Sc 1478_gost.SLDPRT",
+      "Washer 11371_gost.sldprt",
+      "Винт A.M10-6gx12 ГОСТ 1478-93.sldprt",
+      "Винт A.M10x20 ГОСТ 17475-80.sldprt",
+      "Винт A.M12-6gx25 ГОСТ 1478-93.sldprt",
+      "Болт подъёма.SLDPRT",
+      "Гайка.SLDPRT",
+      "Головка домкрата.SLDPRT",
+      "Основа.SLDPRT",
+      "Ось собачки.SLDPRT",
+      "Пружина.SLDPRT",
+      "Ребро.SLDPRT",
+      "Рычаг.SLDPRT",
+      "Собачка.SLDPRT",
+      "Стойка.SLDPRT",
+      "Фиксатор.SLDPRT",
+      "Храповое колесо.SLDPRT",
+      "Шайба конечная.SLDPRT",
+      "Шайба.SLDPRT",
+      "Шпонка.SLDPRT"
+    ],
+    "assemblies": [
+      "Домкрат.SLDASM",
+      "Корпус.SLDASM"
+    ]
+  },
+  "step_analysis": {
+    "declared_unit": "MILLI.METRE",
+    "part_names": [
+      "Собачка",
+      "Шайба конечная",
+      "jack",
+      "Основа",
+      "Болт подъёма",
+      "Винт A.M10x20 ГОСТ 17475-80_Винт A.M10x20 ГОСТ 17475-80",
+      "Пружина",
+      "Винт A.M10-6gx12 ГОСТ 1478-93_Винт A.M10-6gx12 ГОСТ 1478-93",
+      "Корпус",
+      "Гайка",
+      "Стойка",
+      "Ребро",
+      "Винт A.M12-6gx25 ГОСТ 1478-93_Винт A.M12-6gx25 ГОСТ 1478-93",
+      "Шпонка",
+      "Шайба 12 ГОСТ 9649-78",
+      "Рычаг",
+      "Ось собачки",
+      "Храповое колесо",
+      "Головка домкрата",
+      "Шплинт 2,5x25 ГОСТ 397-79_Шплинт 2,5x25 ГОСТ 397-79",
+      "Шайба",
+      "Фиксатор"
+    ],
+    "raw_unit_lines_count": 314,
+    "occurrence_count": 28
+  },
+  "part_step_analysis": [
+    {
+      "filename": "Рычаг.STEP",
+      "declared_unit": "INCH"
+    },
+    {
+      "filename": "Храповое колесо.STEP",
+      "declared_unit": "INCH"
+    }
+  ],
+  "findings": [
+    {
+      "type": "part_unit_differs_from_assembly",
+      "severity": "critical",
+      "part": "Рычаг",
+      "part_unit": "INCH",
+      "assembly_unit": "MILLI.METRE",
+      "message": "Рычаг.STEP uses INCH, while the merged assembly STEP uses MILLI.METRE. The assembly export normalized the original unit difference."
+    },
+    {
+      "type": "part_unit_differs_from_assembly",
+      "severity": "critical",
+      "part": "Храповое колесо",
+      "part_unit": "INCH",
+      "assembly_unit": "MILLI.METRE",
+      "message": "Храповое колесо.STEP uses INCH, while the merged assembly STEP uses MILLI.METRE. The assembly export normalized the original unit difference."
+    },
+    {
+      "type": "unmatched_native_filename",
+      "severity": "info",
+      "part": "Pin 397 P_gost.sldprt",
+      "message": "No direct filename match was found in the STEP product names. This may be caused by Toolbox aliases or renamed components."
+    },
+    {
+      "type": "unmatched_native_filename",
+      "severity": "info",
+      "part": "SC GOST 17475_gost.sldprt",
+      "message": "No direct filename match was found in the STEP product names. This may be caused by Toolbox aliases or renamed components."
+    },
+    {
+      "type": "unmatched_native_filename",
+      "severity": "info",
+      "part": "Sp Sc 1478_gost.SLDPRT",
+      "message": "No direct filename match was found in the STEP product names. This may be caused by Toolbox aliases or renamed components."
+    },
+    {
+      "type": "unmatched_native_filename",
+      "severity": "info",
+      "part": "Washer 11371_gost.sldprt",
+      "message": "No direct filename match was found in the STEP product names. This may be caused by Toolbox aliases or renamed components."
+    },
+    {
+      "type": "suspicious_duplicate_run",
+      "severity": "warning",
+      "part": "Ребро",
+      "count": 4,
+      "message": "Ребро appears 4 times consecutively in the assembly occurrence list."
+    }
+  ],
+  "summary": {
+    "critical": 2,
+    "warnings": 1,
+    "info": 4
+  }
+}

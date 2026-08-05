@@ -1,0 +1,28 @@
+# Environment / secrets
+.env
+*.env
+.env.local
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+build/
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Uploaded test files (keep large CAD files out of git unless you want them tracked)
+*.STEP
+*.step
+*.stl
+*.sldprt
+!examples/*.STEP
